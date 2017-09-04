@@ -6,13 +6,13 @@ Agriculture is the primary occupation in our country for ages. But now due to mi
 Key words: DATA SCIENCE and IoT technologies, Embedded platform,Wi-Fi module, Soil moisture sensor, Temperature sensor,pH sensor.
  
 
-1.INTRODUCTION:
+**1.INTRODUCTION:**
 As the world is trending into new technologies and implementations it is a necessary goal to trend up in agriculture also. Many researches are done in the field of agriculture. Most projects signify the use of wireless sensor network collect data from different sensors deployed at various nodes and send it through the wireless protocol. The collected data provide the information about the various environmental factors. Monitoring the environmental factors is not the complete solution to increase the yield of crops and planting. There are number of other factors that decrease the productivity to a greater extent. Hence 
 
 automation must be implemented in agriculture to overcome these problems. So, in order to provide solution to all such problems, it is necessary to develop an integrated system which will take care of all factors affecting the productivity in every stage. But complete automation in agriculture is not achieved due to various issues. Though it is implemented in the research level it is  given to the farmers as a product to get benefitted from the resources. Hence this paper deals about developing smart agriculture using Data science and IoT implimentation.
 
 
-2.OBJECTIVE:
+**2.OBJECTIVE:**
 The existing method and one of the oldest ways in agriculture is the manual method of checking the parameters. In this method the farmers they themselves verify all the parameters and calculate the readings. But in our mathod 
 [1]It focuses on developing devices and tools to manage, display and alert the users using the advantages of a wireless sensor network system.
  [2]It aims at making agriculture smart using automation and Data Science and IoT technologies. 
